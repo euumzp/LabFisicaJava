@@ -1,0 +1,8 @@
+awk -F, 'NR==1{print "x2,y"; next} NR>1{print $1*$1 "," $2}' data/Cilindros.csv > data/Cilindros_linear.cs
+x,y
+1.00,8.65
+2.00,17.30
+3.00,25.95
+4.00,34.63
+5.00,43.31
+6.00,51.95
